@@ -1,0 +1,60 @@
+Folder PATH listing
+Volume serial number is 8CCF-BF8C
+C:.
+³   pubspec.yaml
+³   structure.txt
+³   
+ÃÄÄÄassets
+³   ÃÄÄÄfonts
+³   ÃÄÄÄimages
+³   ³       logo.png.jpg
+³   ³       
+³   ÀÄÄÄtranslations
+³           am.json
+³           en.json
+³           
+ÀÄÄÄlib
+    ³   main.dart
+    ³   
+    ÃÄÄÄl10n
+    ³       app_localizations.dart
+    ³       
+    ÃÄÄÄmodels
+    ³       bp_reading.dart
+    ³       glucose_reading.dart
+    ³       log_entry.dart
+    ³       medication.dart
+    ³       reminder.dart
+    ³       user.dart
+    ³       
+    ÃÄÄÄproviders
+    ³       app_state.dart
+    ³       bp_provider.dart
+    ³       glucose_provider.dart
+    ³       log_provider.dart
+    ³       medication_provider.dart
+    ³       reminder_provider.dart
+    ³       
+    ÃÄÄÄscreens
+    ³       bp_screen.dart
+    ³       dashboard_screen.dart
+    ³       emergency_screen.dart
+    ³       glucose_screen.dart
+    ³       home_screen.dart
+    ³       login_screen.dart
+    ³       medications_screen.dart
+    ³       profile_screen.dart
+    ³       quote_card.dart
+    ³       reminders_screen.dart
+    ³       reports_screen.dart
+    ³       splash_screen.dart
+    ³       
+    ÃÄÄÄutils
+    ³       theme.dart
+    ³       
+    ÀÄÄÄwidgets
+            app_icon.dart
+            bottom_nav_bar.dart
+            logo_widget.dart
+            quote_card.dart
+            
